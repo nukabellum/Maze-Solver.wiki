@@ -6,3 +6,7 @@ Besprechung von Projektideen
 Einrichten von GitHub-Repo
 
 ## 10.12.2026 (3. Seminar):
+2D-Array für Darstellung
+
+## 17.12.2026 (4. Seminar):
+Labyrinth-Eingabe
