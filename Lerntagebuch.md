@@ -10,3 +10,6 @@ Einrichten von GitHub-Repo
 
 ## 17.12.2026 (4. Seminar):
 Labyrinth-Eingabe
+
+## 18.12.2026 (5. Seminar):
+Testen, ob Start und Ende vorhanden sind
